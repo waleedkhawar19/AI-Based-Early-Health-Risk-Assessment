@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-cloud
+faiss-cpu
+psycopg2-binary
+google-cloud-aiplatform
